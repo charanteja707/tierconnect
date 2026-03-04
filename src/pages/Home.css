@@ -1,0 +1,30 @@
+.home { background: #16213e; min-height: 100vh; color: white; }
+.hero {
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+.hero h1 { font-size: 48px; margin-bottom: 16px; }
+.hero h1 span { color: #2563eb; }
+.hero p { font-size: 20px; color: #aaa; margin-bottom: 32px; }
+.hero-btn {
+  background: #2563eb;
+  color: white;
+  padding: 14px 36px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+.stat-card {
+  background: #1a1a2e;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  min-width: 160px;
+}
+.stat-card h2 { font-size: 40px; color: #2563eb; }

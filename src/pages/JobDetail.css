@@ -1,0 +1,72 @@
+.job-detail-page {
+  background: #16213e;
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+}
+.back-btn {
+  background: transparent;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+.back-btn:hover { background: #2563eb; color: white; }
+.job-detail-card {
+  background: #1a1a2e;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #2563eb33;
+}
+.job-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.job-detail-header h1 { font-size: 32px; color: #2563eb; }
+.job-detail-header h2 { font-size: 20px; color: #ccc; margin-top: 8px; }
+.apply-big-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.apply-big-btn.applied { background: #16a34a; }
+.apply-big-btn:hover { background: #1d4ed8; }
+.job-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding: 16px;
+  background: #16213e;
+  border-radius: 10px;
+}
+.job-meta span { color: #aaa; font-size: 15px; }
+.job-skills { margin-bottom: 24px; }
+.skill-tag {
+  background: #2563eb22;
+  color: #2563eb;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+.job-section { margin-bottom: 28px; }
+.job-section h3 { color: #2563eb; margin-bottom: 12px; font-size: 18px; }
+.job-section p { color: #ccc; line-height: 1.7; }
+.job-section ul { color: #ccc; padding-left: 20px; }
+.job-section ul li { margin-bottom: 8px; line-height: 1.6; }
+.loading { color: white; text-align: center; padding: 100px; font-size: 24px; }
